@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сводная таблица LegalTech конкурентов</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #e8e8e8;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .table-wrapper {
+            max-width: 1200px;
+            width: 100%;
+            background-color: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+        thead th {
+            background-color: #ffffff;
+            color: #000000;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            padding: 16px 10px;
+            text-align: left;
+            border-bottom: 3px solid #4CAF50;
+        }
+        tbody td {
+            font-size: 12.5px;
+            line-height: 1.5;
+            padding: 12px 10px;
+            vertical-align: top;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            border-bottom: 1px solid #d9d9d9;
+            color: #000000;
+        }
+        /* Чередование строк */
+        tbody tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #D4F5D0;
+        }
+        tbody tr:hover {
+            background-color: #A5E89D;
+            transition: background-color 0.2s ease;
+        }
+        /* Ширина столбцов */
+        thead th:nth-child(1) { width: 10%; }
+        thead th:nth-child(2) { width: 19%; }
+        thead th:nth-child(3) { width: 15%; }
+        thead th:nth-child(4) { width: 15%; }
+        thead th:nth-child(5) { width: 9%; }
+        thead th:nth-child(6) { width: 13%; }
+        thead th:nth-child(7) { width: 19%; }
+        /* Стиль названий компаний */
+        .company-name {
+            font-weight: 700;
+            font-size: 13px;
+            color: #000000;
+            text-decoration: none;
+        }
+        .company-name:hover {
+            color: #2E7D32;
+            text-decoration: underline;
+        }
+        .company-parent {
+            font-weight: 400;
+            font-size: 11px;
+            color: #555;
+        }
+        .watermark {
+            text-align: center;
+            padding: 10px;
+            font-size: 10px;
+            color: #888;
+            background-color: #f5f5f5;
+            border-top: 1px solid #d9d9d9;
+        }
+    </style>
+</head>
+<body>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Название</th>
+                    <th>Решаемые задачи</th>
+                    <th>Используемые технологии (включая ИИ)</th>
+                    <th>Интеграции</th>
+                    <th>Тарифы</th>
+                    <th>Поддержка</th>
+                    <th>Ключевые боли рынка</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <a href="https://www.thomsonreuters.com/en/artificial-intelligence/cocounsel.html" target="_blank" class="company-name">CoCounsel</a><br>
+                        <span class="company-parent">Thomson Reuters</span>
+                    </td>
+                    <td>Автоматизация юр. задач: анализ документов, поиск прецедентов, подготовка черновиков, выявление рисков в контрактах, legal research. Оптимизация работы юрдепартаментов.</td>
+10:59
+<td>ИИ (LLM), NLP, машинное обучение; глубокая интеграция с правовой базой Thomson Reuters (Westlaw).</td>
+                    <td>Внутренние системы юрфирм и корпораций, экосистема Thomson Reuters.</td>
+                    <td>По запросу (корпоративные)</td>
+                    <td>Персональная поддержка, обучение, внедрение, техподдержка 24/7 для крупных клиентов.</td>
+                    <td>Снижение нагрузки на юристов, ускорение рутины, снижение риска ошибок, сокращение затрат на внешние исследования.</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.infotrack.com/" target="_blank" class="company-name">InfoTrack</a>
+                    </td>
+                    <td>Проверка контрагентов, due diligence, поиск активов и обременений, сбор данных из госреестров, мониторинг изменений. Сопровождение сделок с недвижимостью.</td>
+                    <td>Агрегация данных из открытых и закрытых источников, автоматизированные запросы к реестрам.</td>
+                    <td>API-интеграции с CRM, ERP; коннекторы к платформам для сделок.</td>
+                    <td>По запросу; калькулятор на сайте</td>
+                    <td>Онлайн-чат, email, телефон, обучение, персональный менеджер для корпоративных клиентов.</td>
+                    <td>Минимизация рисков при сделках, ускорение проверки контрагентов, актуальность данных из реестров.</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.ontra.ai/" target="_blank" class="company-name">Ontra</a>
+                    </td>
+                    <td>Автоматизация жизненного цикла контрактов: подготовка, согласование, подписание, хранение, контроль сроков и обязательств.</td>
+                    <td>ИИ для автогенерации и проверки условий, NLP для анализа текста, инструменты совместной работы.</td>
+                    <td>DocuSign, Microsoft 365, Slack, Salesforce, Google Workspace и др.</td>
+                    <td>По запросу</td>
+                    <td>Тикеты, чат, email; персональный менеджер, база знаний, вебинары.</td>
+                    <td>Замедление сделок из-за ручного согласования, потеря сроков, разрозненность данных по контрактам.</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.fenergo.com/" target="_blank" class="company-name">Fenergo</a>
+                    </td>
+                    <td>KYC/AML-комплаенс, управление данными контрагентов, автоматизация сбора и валидации документов, соответствие регуляторным требованиям.</td>
+                    <td>Машинное обучение для классификации документов, проверки по санкционным спискам, правила валидации данных.</td>
+                    <td>Core-банкинг, CRM, системы комплаенса и идентификации; поддержка форматов обмена данными.</td>
+                    <td>По запросу</td>
+                    <td>Техподдержка, внедрение и настройка, обучение персонала, сопровождение обновлений.</td>
+                    <td>Высокие затраты на ручной KYC, риски штрафов AML, устаревание данных, сложность масштабирования комплаенса.</td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="https://www.accountablehq.com/" target="_blank" class="company-name">AccountableHQ</a>
+                    </td>
+                    <td>Управление рисками и комплаенсом, мониторинг соблюдения политик, отслеживание инцидентов, автоматизация аудитов и отчётности.</td>
+                    <td>Автоматизация рабочих процессов, контроль задач и сроков, сбор доказательств соответствия.</td>
+                    <td>Системы документооборота, трекеры задач, платформы для аудита; API.</td>
+                    <td>По запросу</td>
+                    <td>Email и телефон, обучающие курсы, персональный менеджер, документация.</td>
+10:59
+<td>Сложность контроля комплаенс-процессов, непрозрачность требований, риски несоответствия стандартам.</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="watermark">Сводный анализ конкурентов LegalTech • Данные для внутреннего пользования</div>
+    </div>
+</body>
+</html>
